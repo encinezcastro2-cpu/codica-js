@@ -1,4 +1,2 @@
-import _ from "lodash";
-
-console.log(_.last(["uno", "dos"]));
-console.log("Hola");
+import { miFuncion } from "./src/index.js";
+miFuncion();
